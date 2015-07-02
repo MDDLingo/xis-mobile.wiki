@@ -1,0 +1,1 @@
+**© 2013-2015 André Ribeiro and Alberto Silva (Supervisor) – Instituto Superior Técnico, University of Lisbon, and INESC-ID. All rights reserved.**
